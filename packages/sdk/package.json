@@ -33,7 +33,7 @@
   },
   "dependencies": {
     "axios": "^1.18.0",
-    "axios-eventsource": "^0.2.1",
+    "axios-eventsource": "^0.2.5",
     "source-map-support": "~0.5.21",
     "zod": "^4.6.7"
   },
