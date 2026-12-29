@@ -254,8 +254,8 @@ importers:
         specifier: ^18.0.0
         version: 18.2.0
       yargs-file-commands:
-        specifier: ^2.1.0
-        version: 2.1.0(yargs@18.2.0)
+        specifier: ^2.1.2
+        version: 2.1.2(yargs@18.2.0)
     devDependencies:
       '@types/js-yaml':
         specifier: ^4.0.9
@@ -316,8 +316,8 @@ importers:
         specifier: ^1.18.0
         version: 1.21.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       axios-eventsource:
-        specifier: ^0.2.1
-        version: 0.2.4(axios@1.21.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0))(zod@4.6.7)
+        specifier: ^0.2.5
+        version: 0.2.5(axios@1.21.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0))(zod@4.6.7)
       source-map-support:
         specifier: ~0.5.21
         version: 0.5.21
@@ -3164,9 +3164,9 @@ packages:
     peerDependencies:
       postcss: ^8.1.0
 
-  axios-eventsource@0.2.4:
-    resolution: {integrity: sha512-bp7oAzXSauSTMWPhnyb2nriteVV2MZ1M97+bzHHAfAXWV+YiXH+NcEUuGVudPw4XUV8S025KLHhIQq+ack8haQ==}
-    engines: {node: '>=20.0.0'}
+  axios-eventsource@0.2.5:
+    resolution: {integrity: sha512-nVnhwHu2b5Cy37wskYPn1lLrHa1R9gdOXBiyvqJ4T+IeMXgxNG70hXpAvOGOTqVF/Y6y64bLZWXXStt9COmLFA==}
+    engines: {node: '>=22'}
     peerDependencies:
       axios: '>=1'
       zod: '>=4'
@@ -4114,8 +4114,8 @@ packages:
     resolution: {integrity: sha512-mQw+2fkQbALzQ7V0MY0IqdnXNOeTtP4r0lN9z7AAawCXgqea7bDii20AYrIBrFd/Hx0M2Ocz6S111CaFkUcb0Q==}
     engines: {node: '>=0.8.x'}
 
-  eventsource-parser@3.1.1:
-    resolution: {integrity: sha512-EKN1vKAMcZ8MlYMpaNuxN6R9yakzH6uajHcHVTqWJzvu5pWw9DyhbP35HH8MVBQ+dZjAfDxk+A8NiR9KWaXiyQ==}
+  eventsource-parser@3.1.2:
+    resolution: {integrity: sha512-/5t4SYyW9BKNYLq0xUpyZlEILwcKHo60oz4fQWIUuLiWuP1rCOfEj+yKX2Yby2dgwFW+Uz3mGPN+VUKIXq+FYA==}
     engines: {node: '>=18.0.0'}
 
   execa@10.2.1:
@@ -7799,9 +7799,9 @@ packages:
     engines: {node: '>= 14.6'}
     hasBin: true
 
-  yargs-file-commands@2.1.0:
-    resolution: {integrity: sha512-4ips0PL6c2epNK/dF6H+YNDtbdursTpG84ovw73xJFaeaiJgOwFN7awC8WuPcvqo8MCDAy9ztSub61C2tnaUYA==}
-    engines: {node: '>=22.0.0'}
+  yargs-file-commands@2.1.2:
+    resolution: {integrity: sha512-qEur7XeUt2F0UAuKsEaLu4WFx2h+EiCT8XJjNnpbK4MzhbSjO1JN8RRQItGK2MZnmKxVbY2mDs9EvD3LfzL7Sg==}
+    engines: {node: '>=22'}
     peerDependencies:
       yargs: ^18.0.0
 
@@ -11721,10 +11721,10 @@ snapshots:
       postcss: 8.5.32
       postcss-value-parser: 4.2.0
 
-  axios-eventsource@0.2.4(axios@1.21.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0))(zod@4.6.7):
+  axios-eventsource@0.2.5(axios@1.21.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0))(zod@4.6.7):
     dependencies:
       axios: 1.21.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
-      eventsource-parser: 3.1.1
+      eventsource-parser: 3.1.2
       zod: 4.6.7
 
   axios@1.21.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0):
@@ -12720,7 +12720,7 @@ snapshots:
 
   events@3.3.0: {}
 
-  eventsource-parser@3.1.1: {}
+  eventsource-parser@3.1.2: {}
 
   execa@10.2.1:
     dependencies:
@@ -16852,7 +16852,7 @@ snapshots:
 
   yaml@2.9.1: {}
 
-  yargs-file-commands@2.1.0(yargs@18.2.0):
+  yargs-file-commands@2.1.2(yargs@18.2.0):
     dependencies:
       yargs: 18.2.0
 
